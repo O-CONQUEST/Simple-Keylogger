@@ -15,10 +15,6 @@ python keylogger.py
 Files
 keylogger.py - Main implementation with ethical safeguards
 
-test_keylogger.py - Testing utilities
-
-requirements.txt - Dependencies
-
 Usage
 python
 from keylogger import SimpleKeylogger
